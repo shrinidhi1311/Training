@@ -10,13 +10,12 @@
 class Program {
    #region Methods --------------------------------------------------
    /// <summary>Groups words into anagrams and sorts the groups by their count in descending order</summary>
-   static void Main () {
+   static void Main () =>
       File.WriteAllLines ("anagrams.txt", File.ReadAllLines ("words.txt")
          .GroupBy (w => string.Concat (w.Order ()))
          .Where (g => g.Count () > 1)
          .OrderByDescending (g => g.Count ())
          .Select (g => $"{g.Count ()} {string.Join (" ", g)}"));
-   }
    #endregion
 }
 #endregion
