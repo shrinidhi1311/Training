@@ -1,0 +1,518 @@
+    *  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    H  *  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    H  O  *  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    H  O  U  *  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    H  O  U  S  * 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    H  O  U  S  E 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+    *  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D (E) F  G 
+(H) I  J  K  L  M  N 
+(O) P  Q  R (S) T (U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+    L  *  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D (E) F  G 
+(H) I  J  K  L  M  N 
+(O) P  Q  R (S) T (U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+    L  I  *  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D (E) F  G 
+(H) I  J  K  L  M  N 
+(O) P  Q  R (S) T (U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+    L  I  G  *  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D (E) F  G 
+(H) I  J  K  L  M  N 
+(O) P  Q  R (S) T (U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+    L  I  G  H  * 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D (E) F  G 
+(H) I  J  K  L  M  N 
+(O) P  Q  R (S) T (U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+    L  I  G  H  T 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D (E) F  G 
+(H) I  J  K  L  M  N 
+(O) P  Q  R (S) T (U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+    *  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D (E) F (G)
+(H)(I) J  K [L] M  N 
+(O) P  Q  R (S){T}(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+    C  *  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D (E) F (G)
+(H)(I) J  K [L] M  N 
+(O) P  Q  R (S){T}(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+    C  H  *  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D (E) F (G)
+(H)(I) J  K [L] M  N 
+(O) P  Q  R (S){T}(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+    C  H  A  *  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D (E) F (G)
+(H)(I) J  K [L] M  N 
+(O) P  Q  R (S){T}(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+    C  H  A  I  * 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D (E) F (G)
+(H)(I) J  K [L] M  N 
+(O) P  Q  R (S){T}(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+    C  H  A  I  R 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D (E) F (G)
+(H)(I) J  K [L] M  N 
+(O) P  Q  R (S){T}(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+   (C)(H){A}(I)(R)
+    *  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+{A} B (C) D (E) F (G)
+(H)(I) J  K (L) M  N 
+(O) P  Q (R)(S)(T)(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+   (C)(H){A}(I)(R)
+    B  *  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+{A} B (C) D (E) F (G)
+(H)(I) J  K (L) M  N 
+(O) P  Q (R)(S)(T)(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+   (C)(H){A}(I)(R)
+    B  E  *  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+{A} B (C) D (E) F (G)
+(H)(I) J  K (L) M  N 
+(O) P  Q (R)(S)(T)(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+   (C)(H){A}(I)(R)
+    B  E  A  *  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+{A} B (C) D (E) F (G)
+(H)(I) J  K (L) M  N 
+(O) P  Q (R)(S)(T)(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+   (C)(H){A}(I)(R)
+    B  E  A  C  * 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+{A} B (C) D (E) F (G)
+(H)(I) J  K (L) M  N 
+(O) P  Q (R)(S)(T)(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+   (C)(H){A}(I)(R)
+    B  E  A  C  H 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+{A} B (C) D (E) F (G)
+(H)(I) J  K (L) M  N 
+(O) P  Q (R)(S)(T)(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+   (C)(H){A}(I)(R)
+   (B)(E){A}(C)(H)
+    *  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+{A}(B)(C) D (E) F (G)
+(H)(I) J  K (L) M  N 
+(O) P  Q (R)(S)(T)(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+   (C)(H){A}(I)(R)
+   (B)(E){A}(C)(H)
+    S  *  .  .  . 
+    .  .  .  .  . 
+---------------------
+{A}(B)(C) D (E) F (G)
+(H)(I) J  K (L) M  N 
+(O) P  Q (R)(S)(T)(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+   (C)(H){A}(I)(R)
+   (B)(E){A}(C)(H)
+    S  M  *  .  . 
+    .  .  .  .  . 
+---------------------
+{A}(B)(C) D (E) F (G)
+(H)(I) J  K (L) M  N 
+(O) P  Q (R)(S)(T)(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+   (C)(H){A}(I)(R)
+   (B)(E){A}(C)(H)
+    S  M  I  *  . 
+    .  .  .  .  . 
+---------------------
+{A}(B)(C) D (E) F (G)
+(H)(I) J  K (L) M  N 
+(O) P  Q (R)(S)(T)(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+   (C)(H){A}(I)(R)
+   (B)(E){A}(C)(H)
+    S  M  I  L  * 
+    .  .  .  .  . 
+---------------------
+{A}(B)(C) D (E) F (G)
+(H)(I) J  K (L) M  N 
+(O) P  Q (R)(S)(T)(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+   (C)(H){A}(I)(R)
+   (B)(E){A}(C)(H)
+    S  M  I  L  E 
+    .  .  .  .  . 
+---------------------
+{A}(B)(C) D (E) F (G)
+(H)(I) J  K (L) M  N 
+(O) P  Q (R)(S)(T)(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+   (C)(H){A}(I)(R)
+   (B)(E){A}(C)(H)
+   (S)(M)(I)[L](E)
+    *  .  .  .  . 
+---------------------
+(A)(B)(C) D (E) F (G)
+(H)(I) J  K [L](M) N 
+(O) P  Q (R)(S)(T)(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+   (C)(H){A}(I)(R)
+   (B)(E){A}(C)(H)
+   (S)(M)(I)[L](E)
+    F  *  .  .  . 
+---------------------
+(A)(B)(C) D (E) F (G)
+(H)(I) J  K [L](M) N 
+(O) P  Q (R)(S)(T)(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+   (C)(H){A}(I)(R)
+   (B)(E){A}(C)(H)
+   (S)(M)(I)[L](E)
+    F  I  *  .  . 
+---------------------
+(A)(B)(C) D (E) F (G)
+(H)(I) J  K [L](M) N 
+(O) P  Q (R)(S)(T)(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+   (C)(H){A}(I)(R)
+   (B)(E){A}(C)(H)
+   (S)(M)(I)[L](E)
+    F  I  E  *  . 
+---------------------
+(A)(B)(C) D (E) F (G)
+(H)(I) J  K [L](M) N 
+(O) P  Q (R)(S)(T)(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+   (C)(H){A}(I)(R)
+   (B)(E){A}(C)(H)
+   (S)(M)(I)[L](E)
+    F  I  E  L  * 
+---------------------
+(A)(B)(C) D (E) F (G)
+(H)(I) J  K [L](M) N 
+(O) P  Q (R)(S)(T)(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+   (C)(H){A}(I)(R)
+   (B)(E){A}(C)(H)
+   (S)(M)(I)[L](E)
+    F  I  E  L  D 
+---------------------
+(A)(B)(C) D (E) F (G)
+(H)(I) J  K [L](M) N 
+(O) P  Q (R)(S)(T)(U)
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+   [L](I)(G)(H){T}
+   (C)(H){A}(I)(R)
+   (B)(E){A}(C)(H)
+   (S)(M)(I)[L](E)
+   (F)(I)(E)[L](D)
+---------------------
+(A)(B)(C)(D)(E)(F)(G)
+(H)(I) J  K [L](M) N 
+(O) P  Q (R)(S)(T)(U)
+ V  W  X  Y  Z 
+
+Sorry - the word was PLANT
+

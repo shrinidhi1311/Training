@@ -1,0 +1,252 @@
+    *  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    Q  *  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    Q  Q  *  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    Q  Q  Q  *  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    Q  Q  Q  Q  * 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    Q  Q  Q  Q  Q 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    Q  Q  Q  Q  Q 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+QQQQQ is not a word
+
+
+    Q  Q  Q  Q  * 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    Q  Q  Q  *  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    Q  Q  *  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    Q  *  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    *  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    H  *  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    H  O  *  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    H  O  U  *  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    H  O  U  S  * 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    H  O  U  S  E 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+   (H)(O)(U)(S)(E)
+    *  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D (E) F  G 
+(H) I  J  K  L  M  N 
+(O) P  Q  R (S) T (U)
+ V  W  X  Y  Z 
+
+
+

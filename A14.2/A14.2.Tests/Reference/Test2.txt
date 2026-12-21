@@ -1,0 +1,238 @@
+    *  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    H  *  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    H  O  *  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    H  O  U  *  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    H  O  U  S  * 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    H  O  U  S  E 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    H  O  U  S  * 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    H  O  U  *  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    H  O  *  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    H  *  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    *  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    W  *  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    W  A  *  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    W  A  T  *  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    W  A  T  E  * 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+    W  A  T  E  R 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+ A  B  C  D  E  F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q  R  S  T  U 
+ V  W  X  Y  Z 
+
+
+
+   {W}{A}{T}{E}{R}
+    *  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+    .  .  .  .  . 
+---------------------
+{A} B  C  D {E} F  G 
+ H  I  J  K  L  M  N 
+ O  P  Q {R} S {T} U 
+ V {W} X  Y  Z 
+
+You found the word in 1 tries
+
