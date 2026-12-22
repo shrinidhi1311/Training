@@ -14,7 +14,7 @@ public class PriorityQueueTests {
    #region Tests ----------------------------------------------------
    /// <summary>Tests whether IsEmpty tracks the queue state and Dequeue throws only when the queue is empty</summary>
    [TestMethod]
-   public void Test1 () {
+   public void TestIsEmpty () {
       var pq = new PriorityQueue<int> ();
       Assert.IsTrue (pq.IsEmpty);
       pq.Enqueue (1); pq.Enqueue (2);
@@ -35,7 +35,7 @@ public class PriorityQueueTests {
 
    /// <summary>Tests whether the smallest element is dequeued first</summary>
    [TestMethod]
-   public void Test2 () {
+   public void TestDequeue () {
       var pq = new PriorityQueue<int> ();
       foreach (var n in new[] { 5, -3, 8, 1, 5, 0, -3 }) pq.Enqueue (n);
       Assert.IsTrue (new[] { -3, -3, 0, 1, 5, 5, 8 }.SequenceEqual (RemoveAll (pq)));
@@ -43,7 +43,7 @@ public class PriorityQueueTests {
 
    /// <summary>Tests whether the queue correctly handles a large number of random elements</summary>
    [TestMethod]
-   public void Test3 () {
+   public void TestEnqueue () {
       var pq = new PriorityQueue<int> ();
       var random = new Random (200);
       var values = new List<int> ();
@@ -58,7 +58,7 @@ public class PriorityQueueTests {
 
    /// <summary>Tests whether sorted order holds when Enqueue and Dequeue are interleaved</summary>
    [TestMethod]
-   public void Test4 () {
+   public void TestEnqueueDequeue () {
       var pq = new PriorityQueue<int> ();
       pq.Enqueue (10); pq.Enqueue (4);
       Assert.AreEqual (4, pq.Dequeue ());
@@ -71,7 +71,9 @@ public class PriorityQueueTests {
    #endregion
 
    #region Implementation -------------------------------------------
-   // Dequeues everything from the queue into a list
+   /// <summary>Dequeues everything from the queue into a list</summary>
+   /// <param name="pq">The priority queue to dequeue from</param>
+   /// <returns>A list containing all elements in dequeued order</returns>
    static List<int> RemoveAll (PriorityQueue<int> pq) {
       var result = new List<int> ();
       while (!pq.IsEmpty) result.Add (pq.Dequeue ());
