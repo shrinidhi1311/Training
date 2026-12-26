@@ -8,7 +8,7 @@
 
 namespace A15.Tests;
 
-#region class PriorityQueueTests ------------------------------------------------------------------
+#region Class PriorityQueueTests ------------------------------------------------------------------
 [TestClass]
 public class PriorityQueueTests {
    #region Tests ----------------------------------------------------
@@ -17,20 +17,17 @@ public class PriorityQueueTests {
    public void TestIsEmpty () {
       var pq = new PriorityQueue<int> ();
       Assert.IsTrue (pq.IsEmpty);
-      pq.Enqueue (1); pq.Enqueue (2);
-      Assert.IsFalse (pq.IsEmpty);
-      pq.Dequeue ();
-      Assert.IsFalse (pq.IsEmpty);
-      bool isThrown = false;
-      for (int i = 0; i < 2; i++) {
-         try {
-            pq.Dequeue ();
-         } catch (InvalidOperationException) {
-            isThrown = true;
-         }
+      foreach (var n in new[] { 1, 2 }) pq.Enqueue (n);
+      foreach (var n in new[] { 1, 2 }) {
+         Assert.IsFalse (pq.IsEmpty);
+         Assert.AreEqual (n, pq.Dequeue ());
       }
-      Assert.IsTrue (isThrown);
       Assert.IsTrue (pq.IsEmpty);
+      foreach (var n in new[] { 1, 2 }) {
+         bool isThrown = false;
+         try { pq.Dequeue (); } catch (InvalidOperationException) { isThrown = true; }
+         Assert.IsTrue (isThrown);
+      }
    }
 
    /// <summary>Tests whether the smallest element is dequeued first</summary>
@@ -38,7 +35,8 @@ public class PriorityQueueTests {
    public void TestDequeue () {
       var pq = new PriorityQueue<int> ();
       foreach (var n in new[] { 5, -3, 8, 1, 5, 0, -3 }) pq.Enqueue (n);
-      Assert.IsTrue (new[] { -3, -3, 0, 1, 5, 5, 8 }.SequenceEqual (RemoveAll (pq)));
+      foreach (var expected in new[] { -3, -3, 0, 1, 5, 5, 8 }) Assert.AreEqual (expected, pq.Dequeue ());
+      Assert.IsTrue (pq.IsEmpty);
    }
 
    /// <summary>Tests whether the queue correctly handles a large number of random elements</summary>
@@ -53,31 +51,32 @@ public class PriorityQueueTests {
          pq.Enqueue (n);
       }
       values.Sort ();
-      Assert.IsTrue (values.SequenceEqual (RemoveAll (pq)));
+      foreach (var expected in values) Assert.AreEqual (expected, pq.Dequeue ());
+      Assert.IsTrue (pq.IsEmpty);
    }
 
    /// <summary>Tests whether sorted order holds when Enqueue and Dequeue are interleaved</summary>
    [TestMethod]
    public void TestEnqueueDequeue () {
       var pq = new PriorityQueue<int> ();
-      pq.Enqueue (10); pq.Enqueue (4);
+      foreach (var n in new[] { 10, 4 }) pq.Enqueue (n);
       Assert.AreEqual (4, pq.Dequeue ());
-      pq.Enqueue (1); pq.Enqueue (7);
-      Assert.AreEqual (1, pq.Dequeue ());
-      Assert.AreEqual (7, pq.Dequeue ());
-      Assert.AreEqual (10, pq.Dequeue ());
+      foreach (var n in new[] { 1, 7 }) pq.Enqueue (n);
+      foreach (var expected in new[] { 1, 7, 10 }) Assert.AreEqual (expected, pq.Dequeue ());
       Assert.IsTrue (pq.IsEmpty);
    }
-   #endregion
 
-   #region Implementation -------------------------------------------
-   /// <summary>Dequeues everything from the queue into a list</summary>
-   /// <param name="pq">The priority queue to dequeue from</param>
-   /// <returns>A list containing all elements in dequeued order</returns>
-   static List<int> RemoveAll (PriorityQueue<int> pq) {
-      var result = new List<int> ();
-      while (!pq.IsEmpty) result.Add (pq.Dequeue ());
-      return result;
+   /// <summary>Tests whether Count updates correctly during Enqueue and Dequeue operations</summary>
+   [TestMethod]
+   public void TestCount () {
+      var pq = new PriorityQueue<int> ();
+      Assert.AreEqual (0, pq.Count);
+      foreach (var n in new[] { 10, 20, 30 }) pq.Enqueue (n);
+      Assert.AreEqual (3, pq.Count);
+      foreach (var expected in new[] { 2, 1, 0 }) {
+         pq.Dequeue ();
+         Assert.AreEqual (expected, pq.Count);
+      }
    }
    #endregion
 }
